@@ -1,0 +1,77 @@
+# Uploads directory (user-generated content)
+uploads/
+
+# Cache directories
+cache/
+w3tc-config/
+wp-rocket-config/
+
+# Backup files
+*.sql
+*.tar.gz
+*.zip
+
+# Log files
+*.log
+debug.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node modules (if you use build tools)
+node_modules/
+npm-debug.log
+
+# Composer vendor directory (if you use Composer)
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# wpvivid backup files
+wpvividbackups/
+wpvivid_staging/
+wpvivid_uploads/
+
+# Ignore everything in themes except your custom themes
+themes/*
+!themes/your-custom-theme-name/
+!themes/another-custom-theme/
+
+# Ignore everything in plugins except your custom plugins
+plugins/*
+!plugins/your-custom-plugin/
+!plugins/another-custom-plugin/
+
+# Always ignore uploads, cache, etc.
+uploads/
+cache/
+*.log
+
+
+# Plugin-specific ignores
+# Add specific plugins you don't want to track
+# Example:
+# plugins/plugin-name/
+
+# Mu-plugins that are managed separately
+# mu-plugins/some-plugin/
